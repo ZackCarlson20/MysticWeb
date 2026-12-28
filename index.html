@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mystic Web Studio | Small business web design in Groton, CT</title>
+<meta name="description" content="Custom websites for small businesses in Connecticut and beyond. Explore design concepts, compare packages and request a quote from Zack Carlson.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="sky" id="home">
+<header class="wrap"><a class="brand" href="#home"><img src="mark.svg" alt="" width="40" height="40">Mystic Web Studio</a>
+<nav id="nav"><a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<button class="outline" data-start>Start a project</button><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button></header>
+<main><section class="intro">
+<div class="place"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10Q20 15 12 22Q4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> Based in Groton, CT</div>
+<h1>Websites that turn<br><em>clicks into customers.</em></h1>
+<p>Custom web design for small businesses that want more calls, bookings, and quote requests.</p>
+<div class="row"><button data-start>Get a free quote</button><a class="outline btn" href="#work">View work</a></div>
+</section></main></div>
+<div class="wrap">
+<section id="work"><div class="heading"><h2>Selected work<span>.</span></h2><div class="controls"><button aria-label="Previous design" id="prev">‹</button><button aria-label="Next design" id="next">›</button></div></div>
+<div id="projects"></div></section>
+<section id="services" class="split"><div><h2>Services<span>.</span></h2><p>I’m Zack Carlson, a web designer based in Groton, Connecticut. You’ll work directly with me from the first sketch through launch.</p></div>
+<div class="lines"><article><h3>Custom web design</h3><p>I’ll organize your services, photos, and pricing so people can find what they need and contact you on any screen.</p></article>
+<article><h3>Website redesigns</h3><p>Keep your domain and the content that works. I’ll simplify the navigation, refresh the layout, and check the links before launch.</p></article>
+<article><h3>Ongoing updates</h3><p>Seasonal hours, new photos, or a change in pricing? Optional care starts at $49 a month for up to 30 minutes of edits.</p></article></div></section>
+<section id="pricing"><h2>Website packages<span>.</span></h2><p>One-time starting prices. You’ll get a written quote before work begins.</p><div class="plans"></div></section>
+<section id="faq" class="split"><h2>Common questions<span>.</span></h2><div class="lines">
+<details><summary>What do I need to get started?</summary><p>Tell me what you do, who you serve, and what you’d like visitors to do. If you have a logo, photos, or an existing site, we’ll use those as a starting point.</p></details>
+<details><summary>How does payment work?</summary><p>Once we agree on the scope, price, and schedule, a 50% deposit starts the project. The balance is due after your review, before launch or handoff.</p></details>
+<details><summary>Who owns my domain and hosting?</summary><p>You’ll register both in your own accounts and pay providers directly. I’ll help connect them. Those fees are separate from the design price.</p></details>
+<details><summary>Can I update the site myself?</summary><p>Yes, if you’d like a visual editor, mention it when requesting a quote so I can price the right setup. I also offer optional updates for sites I maintain.</p></details>
+<details><summary>Can you connect my booking system?</summary><p>I can link your existing scheduler so customers can book directly. For embedded booking, payments, or a store, share your platform and I’ll quote the integration separately.</p></details></div></section>
+</div>
+<footer><h2>Let’s build <em>your site.</em></h2><button data-start>Start a project</button><a class="email" href="mailto:carlsonzack24@gmail.com">carlsonzack24@gmail.com</a><div class="wrap"><a class="brand" href="#home"><img src="mark.svg" alt="" width="34" height="34">Mystic Web Studio</a><a href="#home">Back to top</a></div></footer>
+<dialog id="quote" aria-labelledby="qtitle"><button class="close" aria-label="Close">×</button><h2 id="qtitle">Start a project<span>.</span></h2>
+<form><label>Your name<input name="person" autocomplete="name" maxlength="80" required pattern=".*\S.*"></label>
+<label>Email<input name="email" autocomplete="email" type="email" maxlength="120" required></label>
+<label>Project type<select name="plan"><option>Help me choose</option><option>One page</option><option>Three pages</option><option>Five pages</option><option>Redesign</option><option>Website care</option></select></label>
+<label>What do you have in mind?<textarea name="notes" placeholder="Your business, website link, goals, and timeline…" required maxlength="600"></textarea></label>
+<p>This opens a draft in your email app. Send it there to reach <a href="mailto:carlsonzack24@gmail.com">carlsonzack24@gmail.com</a>.</p>
+<div class="row"><button>Open email draft</button><button type="button" id="copy" class="outline">Copy details</button></div><div role="status"></div></form></dialog>
+<dialog id="design" aria-labelledby="projecttitle"><button class="close" aria-label="Close">×</button><div id="example"></div><button data-start>Request a similar site</button></dialog>
+<script src="app.js"></script></body></html>
