@@ -4,7 +4,7 @@
 <title>Mystic Web Studio | Small business web design in Groton, CT</title>
 <meta name="description" content="Custom websites for small businesses in Connecticut and beyond. Explore design concepts, compare packages and request a quote from Zack Carlson.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head><body>
 <div class="sky" id="home">
 <header class="wrap"><a class="brand" href="#home"><img src="mark.svg" alt="" width="40" height="40">Mystic Web Studio</a>
@@ -33,11 +33,15 @@
 </div>
 <footer><h2>Let’s build <em>your site.</em></h2><button data-start>Start a project</button><a class="email" href="mailto:carlsonzack24@gmail.com">carlsonzack24@gmail.com</a><div class="wrap"><a class="brand" href="#home"><img src="mark.svg" alt="" width="34" height="34">Mystic Web Studio</a><a href="#home">Back to top</a></div></footer>
 <dialog id="quote" aria-labelledby="qtitle"><button class="close" aria-label="Close">×</button><h2 id="qtitle">Start a project<span>.</span></h2>
-<form><label>Your name<input name="person" autocomplete="name" maxlength="80" required pattern=".*\S.*"></label>
+<form method="post" action="https://api.web3forms.com/submit">
+<input type="hidden" name="access_key" value="26cdffdf-1113-4356-bc03-989ca4ea7677">
+<input type="hidden" name="from_name" value="Mystic Web Studio">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none"><label>Your name<input name="person" autocomplete="name" maxlength="80" required pattern=".*\S.*"></label>
 <label>Email<input name="email" autocomplete="email" type="email" maxlength="120" required></label>
 <label>Project type<select name="plan"><option>Help me choose</option><option>One page</option><option>Three pages</option><option>Five pages</option><option>Redesign</option><option>Website care</option></select></label>
 <label>What do you have in mind?<textarea name="notes" placeholder="Your business, website link, goals, and timeline…" required maxlength="600"></textarea></label>
-<p>This opens a draft in your email app. Send it there to reach <a href="mailto:carlsonzack24@gmail.com">carlsonzack24@gmail.com</a>.</p>
-<div class="row"><button>Open email draft</button><button type="button" id="copy" class="outline">Copy details</button></div><div role="status"></div></form></dialog>
+<p>Web3Forms stores your request and forwards it to Zack. Please leave out passwords and payment details.</p>
+<div class="row"><button type="submit" id="send">Submit quote request</button></div>
+</form><div role="status" tabindex="-1" aria-live="polite"></div></dialog>
 <dialog id="design" aria-labelledby="projecttitle"><button class="close" aria-label="Close">×</button><div id="example"></div><button data-start>Request a similar site</button></dialog>
-<script src="app.js"></script></body></html>
+<script src="app.js?v=2"></script></body></html>
